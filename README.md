@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rishav</h1>
-<h3 align="center">🎓 Third-year Dual Degree Student (B.Tech + M.Tech) in Mathematics and Computing at NIT Patna 💡 Passionate about Web Development, Blockchain, DSA, and Cybersecurity 🛠️ Building projects that bridge theory with real-world impact 🌐 Exploring the future of decentralized tech & secure systems 📈 Always learning, always debugging, always evolving</h3>
+<h3 align="center">🎓 Third-year Dual Degree Student (B.Tech + M.Tech) in Mathematics and Computing at NIT Patna 💡 Passionate about Web Development, Blockchain, DSA, ans AI 🛠️ Building projects that bridge theory with real-world impact 🌐 Exploring the future of decentralized tech & secure systems 📈 Always learning, always debugging, always evolving</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=risxeng&label=Profile%20views&color=0e75b6&style=flat" alt="risxeng" /> </p>
 
